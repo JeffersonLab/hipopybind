@@ -24,6 +24,9 @@ ninja = ">=1.8.2"
 pybind11 = ">=3.0.1"
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.0.0"
+pytest = [
+    { version = "^8.0.0", python = "<3.10" },
+    { version = "^9.0.3", python = ">=3.10" }
+]
 clang-format = "^17.0.0"      # For local C++ formatting
 meson-python = "^0.18.0"
